@@ -1,0 +1,18 @@
+{
+    "name": "Minerva.Inspector.Editor",
+    "rootNamespace": "",
+    "references": [
+        "GUID:5fb05f9d0b774e819fa9608bc821d7e2"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,17 @@
+{
+  "name": "com.minervagamestudio.inspector",
+  "version": "0.1.0",
+  "displayName": "Minerva Inspector",
+  "description": "Inspector attributes and editor drawers for Minerva Game Studio Unity projects.",
+  "unity": "2021.3",
+  "keywords": [
+    "inspector",
+    "editor",
+    "attributes",
+    "minerva game studio"
+  ],
+  "author": {
+    "name": "Minerva Game Studio",
+    "email": "library.of.meialia@gmail.com"
+  }
+}
